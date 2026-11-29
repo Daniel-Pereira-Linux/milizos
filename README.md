@@ -77,7 +77,7 @@ Nada é formato próprio: os pontos são snapshots btrfs, montados somente leitu
 ## Pandora: caixas Linux descartáveis
 
 Debian, Kali, AlmaLinux, Ubuntu, Fedora, Arch, Rocky, openSUSE, Alpine ou Parrot rodando
-dentro do MilizOS, em conteiners sem root.
+dentro do MilizOS, em contêineres sem root.
 
 - **Atalho automático.** Instalou um programa na caixa (pelo app ou com o `apt`/`dnf`/`pacman`
   dela) e ele aparece no menu do GNOME, rodando dentro da caixa.
@@ -130,7 +130,7 @@ Suite, por exemplo) roda em uma caixa Kali da Pandora.
 ## Baixar e instalar
 
 1. Baixe a ISO em [Releases](https://github.com/Daniel-Pereira-Linux/milizos/releases/latest).
-   A ISO passa do limite de 2 GB por arquivo do GitHub, entao vai em duas partes. Junte e confira:
+   A ISO passa do limite de 2 GB por arquivo do GitHub, então vai em duas partes. Junte e confira:
    ```bash
    curl -fL --remote-name-all "https://github.com/Daniel-Pereira-Linux/milizos/releases/download/v2.1.0/MilizOS-2.1.0-x86_64.iso.part-0[0-1]" "https://github.com/Daniel-Pereira-Linux/milizos/releases/download/v2.1.0/MilizOS-2.1.0-x86_64.iso.sha256" \
      && cat MilizOS-2.1.0-x86_64.iso.part-* > MilizOS-2.1.0-x86_64.iso \

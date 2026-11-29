@@ -256,7 +256,7 @@ dispará-la. O que ela garante é que você fica sabendo e que o ponto bom conti
 
 ## Pandora
 
-Uma **caixa** é outra distribuição Linux inteira rodando em um conteiner sem root
+Uma **caixa** é outra distribuição Linux inteira rodando em um contêiner sem root
 (podman + distrobox). Serve para usar uma ferramenta que só existe no Kali, testar um
 pacote do Debian ou compilar algo no Alma sem sujar o MilizOS.
 
@@ -299,7 +299,7 @@ no modo isolado, a pasta pessoal dela. O MilizOS não é tocado.
 
 ### Sem a Pandora
 
-As caixas são conteiners comuns: `podman ps -a`, `distrobox list` e
+As caixas são contêineres comuns: `podman ps -a`, `distrobox list` e
 `distrobox enter NOME` funcionam. Os atalhos chamam
 `/usr/libexec/milizos/pandora-enter NOME -- comando`, que liga a caixa e reaplica o
 isolamento de rede antes de executar.
@@ -307,7 +307,7 @@ isolamento de rede antes de executar.
 ### Limites
 
 - O modo **Ponte** compartilha a pilha de rede do host; a caixa não ganha um IP próprio na
-  rede local (conteiner sem root não consegue isso).
+  rede local (contêiner sem root não consegue isso).
 - No modo **Isolada**, o filtro fica dentro da rede da caixa. Ele barra programas comuns;
   um processo que vire root *dentro da caixa* pode removê-lo. Para malware de verdade, use
   uma máquina virtual.
