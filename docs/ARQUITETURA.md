@@ -28,7 +28,7 @@ O MilizOS é um Fedora 44 com quatro pacotes próprios por cima:
 | `milizos-tools` | **Heloisa**, **Pandora**, menu de ferramentas, perfil de sensor |
 
 A regra de projeto é uma só: **nada de formato próprio**. A Heloisa guarda a história em
-snapshots btrfs comuns; a Pandora usa conteiners podman comuns; as atualizações chegam por
+snapshots btrfs comuns; a Pandora usa contêineres podman comuns; as atualizações chegam por
 um repositório `dnf` comum. Se os aplicativos sumirem, as ferramentas de sempre continuam
 lendo e operando tudo.
 
@@ -172,7 +172,7 @@ volumes btrfs com a pasta `snapshots/`, restaura o ponto escolhido como `root`, 
 | `/usr/libexec/milizos/pandora-enter` | porta de entrada de toda execução na caixa |
 | `pandora-watch.service` (usuário) | leva ao menu o que é instalado nas caixas |
 
-Uma caixa é um conteiner criado com `distrobox create`, marcado com os rótulos
+Uma caixa é um contêiner criado com `distrobox create`, marcado com os rótulos
 `pandora=1` e `pandora.mode=isolada|ponte`.
 
 ### Atalhos automáticos
